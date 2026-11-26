@@ -27,10 +27,7 @@ def main() -> None:
     print ("\nPatient Priority:")
     while not triage.is_empty():
         name, severity = triage.process_next()
-        print(f"\n Current Patient: {name} (Severity {severity})")
-        next_patient = triage.peek_next()
-        if next_patient:
-            print(f"Next patient: {next_patient[0]} (Severity: {next_patient[1]})")
+        print(f" Current Patient: {name} (Severity {severity})")
 
 if __name__ == "__main__":
     main()
